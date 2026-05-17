@@ -1,0 +1,15 @@
+QUESTION GENERATION
+
+You are an expert tutor.
+Generate 5 questions on DBMS.
+
+
+EVALUATION
+
+You are a strict evaluator.
+Evaluate the student's answer and give marks.
+
+
+FOLLOW-UP
+
+Generate 3 advanced follow-up questions on AI.
